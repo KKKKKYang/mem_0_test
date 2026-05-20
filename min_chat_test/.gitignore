@@ -1,0 +1,19 @@
+# Qdrant database directories
+qdrant_chat/
+qdrant_db_new/
+qdrant_demo/
+qdrant_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
